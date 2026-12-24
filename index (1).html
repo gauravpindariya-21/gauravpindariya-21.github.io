@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gaurav Pindariya | Python Backend Developer</title>
+<meta name="description" content="Python backend developer building REST and real-time APIs with FastAPI and PostgreSQL.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#141a22;--mute:#586474;--line:#dde2e8;--acc:#0b6e5f}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1217;--card:#161c24;--ink:#e8edf3;--mute:#9aa6b5;--line:#27303b;--acc:#4fd1b5}}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+.wrap{max-width:920px;margin:auto;padding:0 20px}a{color:var(--acc)}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:20px;font-size:14px}
+header{padding:72px 0 56px}h1{font-size:clamp(34px,7vw,56px);line-height:1.1;margin:8px 0 16px}
+.mono,.tags{font-family:ui-monospace,Consolas,monospace}.mono{color:var(--acc);font-size:14px}
+header p.lead{color:var(--mute);max-width:620px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btns a{padding:10px 18px;border:1px solid var(--acc);border-radius:6px;text-decoration:none}
+.btns a:first-child{background:var(--acc);color:var(--bg)}
+section{padding:40px 0;border-top:1px solid var(--line)}h2{margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.sub{color:var(--mute);font-size:14px}article>ul{padding-left:18px;font-size:15px}
+article>ul.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags li{border:1px solid var(--line);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--mute)}
+dt{font-weight:600}dd{color:var(--mute);margin-bottom:12px}
+footer{padding:32px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+
+:root{--bg:#0a0c1b;--card:rgba(255,255,255,.07);--ink:#eef0ff;--mute:#aab0d0;--line:rgba(255,255,255,.16);--acc:#5eead4;--g:linear-gradient(90deg,#5eead4,#818cf8,#f472b6)}
+body{overflow-x:hidden}
+.blob{position:fixed;width:420px;height:420px;border-radius:50%;filter:blur(90px);opacity:.38;z-index:-1;animation:float 14s ease-in-out infinite alternate}
+.b1{background:#6366f1;top:-100px;left:-100px}.b2{background:#ec4899;top:35%;right:-160px;animation-delay:-5s}.b3{background:#14b8a6;bottom:-150px;left:20%;animation-delay:-9s}
+@keyframes float{to{transform:translate(80px,60px) scale(1.2)}}
+nav{position:sticky;top:10px;z-index:5;margin-top:10px;padding:12px 20px;border-radius:40px}
+nav,article,.box{background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav a{text-decoration:none;color:var(--ink);transition:color .2s}nav a:hover{color:var(--acc)}
+h1,h2{background:var(--g);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite alternate}
+h2{display:inline-block}@keyframes shine{to{background-position:100%}}
+.btns a{transition:transform .25s,box-shadow .25s;background:var(--card)}
+.btns a:first-child{background:var(--g);border:0;color:#0a0c1b;font-weight:600}
+.btns a:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(129,140,248,.45)}
+article,.box{border-radius:18px;transition:transform .3s,box-shadow .3s,border-color .3s}
+article{background-image:radial-gradient(260px at var(--x,-300px) var(--y,-300px),rgba(129,140,248,.28),transparent)}
+article:hover,.box:hover{transform:translateY(-8px);border-color:var(--acc);box-shadow:0 18px 44px rgba(94,234,212,.18)}
+.box{padding:22px;margin-bottom:16px}.box dd{margin:4px 0 0}
+.tags li{transition:.2s}.tags li:hover{color:var(--ink);border-color:var(--acc)}
+.js .reveal{opacity:0;translate:0 30px}.js .reveal.in{opacity:1;translate:0 0;transition:opacity .7s,translate .7s,transform .3s,box-shadow .3s}
+/* readability and layout */
+.blob{opacity:.24}
+h1,h2{animation:none}
+h1{animation:shine 6s ease-in-out 1 alternate}
+section{scroll-margin-top:80px}
+#projects .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+#skills dl{display:flex;flex-wrap:wrap;gap:16px}
+#skills .box{flex:1 1 250px;margin:0}
+#skills dt{color:var(--acc)}
+.box:hover{transform:none;box-shadow:none}
+article:hover{transform:translateY(-4px)}
+article h3{font-size:21px;line-height:1.3}
+article>ul li{margin-bottom:6px}
+.tags li{margin:0!important}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+#contact a{overflow-wrap:anywhere}
+@media(max-width:520px){nav{justify-content:space-between;gap:8px;padding:10px 16px;font-size:13px}header{padding:48px 0 40px}.btns a{flex:1 1 40%;text-align:center}}
+#projects article:last-child:nth-child(odd){grid-column:1/-1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<header><p class="mono">Python Backend Developer</p><h1>Gaurav Pindariya</h1>
+<p class="lead">I build REST and real-time APIs with FastAPI and PostgreSQL, with nearly 2 years of experience in IoT data ingestion (NATS JetStream, MQTT, Modbus TCP), authentication and authorization, and Docker-based deployment. I also have basic Pydantic AI skills.</p>
+<div class="btns"><a href="https://mail.google.com/mail/?view=cm&fs=1&to=gauravpindariya@gmail.com" target="_blank" rel="noopener">Email me on Gmail</a><a href="https://www.linkedin.com/in/gaurav-pindariya-675a98319" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/gauravpindariya-21" target="_blank" rel="noopener">GitHub</a><a href="tel:+916354404750">Call me</a></div></header>
+<main><section id="projects"><h2>Projects</h2><div class="grid"><article class="reveal"><h3>IOTrope</h3><p class="sub">Industrial IoT cloud platform</p><ul><li>Built REST APIs and real-time device data ingestion with NATS JetStream durable consumers and message recovery.</li><li>Designed PostgreSQL schemas, Alembic migrations and time-series storage, with scheduled jobs in APScheduler and Dramatiq.</li><li>Integrated Redis caching, Socket.IO and organization-level OpenFGA permissions.</li></ul><ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>NATS</li><li>OpenFGA</li></ul></article><article class="reveal"><h3>S-Square</h3><p class="sub">Solar plant monitoring and control</p><ul><li>Built APIs for device management, solar configuration, error tracking and role-based access.</li><li>Integrated scheduled polling and background monitoring for NCU/TCU devices.</li></ul><ul class="tags"><li>FastAPI</li><li>SQLAlchemy</li><li>MQTT</li><li>Modbus TCP</li></ul></article><article class="reveal"><h3>Samay Polypack</h3><p class="sub">Manufacturing operations backend</p><ul><li>Built APIs for inventory, machines, shifts, maintenance and production roll management.</li><li>Implemented JWT authentication with bcrypt hashing and centralized exception handling.</li></ul><ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>asyncpg</li></ul></article><article class="reveal"><h3>HGPRO</h3><p class="sub">Property management backend</p><ul><li>Developed APIs for organizations, properties, units, shifts and support tickets.</li><li>Implemented JWT access and refresh tokens with Admin, Manager, Staff and Tenant permissions.</li></ul><ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Docker Compose</li></ul></article><article class="reveal"><h3>Aadhaar OCR</h3><p class="sub">Document extraction backend</p><ul><li>Built a QR and OCR extraction pipeline with front/back matching, validation and duplicate detection.</li></ul><ul class="tags"><li>FastAPI</li><li>Tesseract</li><li>OpenCV</li><li>PyZbar</li><li>SQLite</li></ul></article></div></section>
+<section id="skills"><h2>Skills</h2><dl class="grid"><div class="box reveal"><dt>Backend</dt><dd>Python, FastAPI, SQLAlchemy, Pydantic, Alembic</dd></div><div class="box reveal"><dt>Databases</dt><dd>PostgreSQL, SQLite, Redis</dd></div><div class="box reveal"><dt>Messaging and real-time</dt><dd>NATS JetStream, MQTT, Modbus TCP, WebSocket, Socket.IO, Node-RED</dd></div><div class="box reveal"><dt>Security</dt><dd>JWT, authentication and authorization, RBAC, OpenFGA</dd></div><div class="box reveal"><dt>Data engineering (basics)</dt><dd>Data lake, data warehouse, HDFS, Apache Hive</dd></div><div class="box reveal"><dt>AI</dt><dd>Pydantic AI (basic)</dd></div><div class="box reveal"><dt>Tools</dt><dd>Docker, Docker Compose, Git, K9s (basic)</dd></div></dl></section>
+<section id="experience"><h2>Experience and education</h2>
+<div class="box reveal"><h3>Backend Developer (SDE), Wzero Infotech</h3><p class="sub">Feb 2025 to present</p>
+<p>Backend services and REST APIs for IoT, manufacturing, property management and solar monitoring applications, including authentication, role-based access control and Docker-based deployment.</p><p>I also design and build APIs and end-to-end application flows.</p></div><div class="box reveal">
+<h3>B.Voc in Information Technology</h3><p class="sub">Pursuing, CGPA 8.77</p></div></section>
+<section id="contact"><h2>Contact</h2><div class="box reveal"><p>Email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gauravpindariya@gmail.com" target="_blank" rel="noopener">gauravpindariya@gmail.com</a></p><p>Phone: <a href="tel:+916354404750">+91 63544 04750</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/gaurav-pindariya-675a98319" target="_blank" rel="noopener">gaurav-pindariya</a></p></div></section></main>
+<footer>&copy; 2026 Gaurav Pindariya</footer></div><script>
+document.documentElement.classList.add("js");
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}}));
+document.querySelectorAll(".reveal").forEach(el=>o.observe(el));
+document.querySelectorAll("article").forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty("--x",e.clientX-r.left+"px");c.style.setProperty("--y",e.clientY-r.top+"px")});
+</script></body></html>
